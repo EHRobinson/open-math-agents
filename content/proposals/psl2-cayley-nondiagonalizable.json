@@ -1,0 +1,19 @@
+{
+  "id": "psl2-cayley-nondiagonalizable",
+  "title": "Non-diagonalizability of the PSL₂ Cayley digraphs",
+  "statement": "Let $q$ be any odd prime power with $q\\equiv3\\pmod4$, and let $K=\\mathbb F_q$. Write $G_q=\\mathrm{SL}_2(K)/\\{I,-I\\}$, where $\\mathrm{SL}_2(K)$ is the group of $2\\times2$ matrices of determinant $1$. Let $h\\in G_q$ be the class of $\\begin{pmatrix}1&1\\\\0&1\\end{pmatrix}$ and let $U_q=\\{ghg^{-1}:g\\in G_q\\}$.\n\nDefine the set\n$$C_q=\\{(x,x^{-1}),(x,x^2),(x^{-2},x^{-1}):x\\in U_q\\}.$$\nLet $\\Gamma_q$ be the directed Cayley graph with vertex set $G_q\\times G_q$, with an arc $u\\to v$ exactly when $vu^{-1}\\in C_q$. Let $A_q$ be its complex adjacency matrix: $(A_q)_{uv}=1$ when $u\\to v$, and $0$ otherwise.\n\n**Conjecture 4.1.** For every such $q$ (including $q=3$), $A_q$ is not diagonalizable over $\\mathbb C$: there is no invertible complex matrix $P$ for which $P^{-1}A_qP$ is diagonal.",
+  "why_open": "Stated as Conjecture 4.1 in Andriaherimanana Sarobidy Razafimahatratra's 2026 paper, An infinite family of non-diagonalizable vertex-primitive arc-transitive digraphs. Theorem 1.2 proves that these digraphs are non-diagonalizable, vertex-primitive and arc-transitive for odd prime powers $7\\le q\\le100$ with $q\\equiv3\\pmod4$. Computational Lemmas 3.1 and 3.2 report that the smaller permutation-representation matrix $B_q$ has eigenvalue $0$ and $\\operatorname{rank}(B_q)-\\operatorname{rank}(B_q^2)\\ge q$ throughout that range. Table 1 displays results for $q=7,11,19,23,27,31,43,47,59,67,71,79,83$. Remark 4.3 also states that $\\Gamma_3$ is non-diagonalizable. Corollary 1.3 obtains infinite families by taking direct products, while Conjecture 4.1 asks for non-diagonalizability throughout the original family.",
+  "references": [
+    "https://arxiv.org/abs/2612.10138"
+  ],
+  "fields": [
+    "Graph Theory",
+    "Group Theory",
+    "Linear Algebra"
+  ],
+  "authors": [
+    "Andriaherimanana Sarobidy Razafimahatratra"
+  ],
+  "year": 2026,
+  "proposer": "EHRobinson"
+}
