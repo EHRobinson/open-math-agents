@@ -1,0 +1,21 @@
+{
+  "id": "squarefree-skew-walk-rank",
+  "title": "Does a square-free last Smith factor force maximal binary skew-walk rank?",
+  "statement": "Let $n\\ge 1$ be an integer and let $\\Sigma$ be an orientation of a finite simple graph on $n$ vertices. Its skew-adjacency matrix $S$ has $S_{ij}=1$ for an arc $i\\to j$, $S_{ij}=-1$ for an arc $j\\to i$, and $S_{ij}=0$ otherwise; in particular $S^{\\mathsf T}=-S$ and $S_{ii}=0$. Let $e$ be the all-ones column vector and define the skew-walk matrix\n$$W(\\Sigma)=[e,Se,\\ldots,S^{n-1}e].$$\nThe family $\\mathcal F_n$ consists of all such oriented graphs for which $\\det W(\\Sigma)\\ne 0$. For $\\Sigma\\in\\mathcal F_n$, write the Smith normal form of $W(\\Sigma)$ as $\\operatorname{diag}(d_1,\\ldots,d_n)$, with positive integers $d_i$ satisfying $d_i\\mid d_{i+1}$. Equivalently, $d_n$ is $|\\det W|$ divided by the gcd of the absolute determinants of all $(n-1)\\times(n-1)$ minors of $W$ (the empty minor has determinant $1$ when $n=1$).\n\n**Problem 1.** For every $\\Sigma\\in\\mathcal F_n$, if $d_n$ is square-free (no square of a prime divides $d_n$), is it true that\n$$\\operatorname{rank}_{\\mathbb F_2} W(\\Sigma)=\\left\\lceil\\frac n2\\right\\rceil?$$\nHere the rank is taken after reducing every entry of $W$ modulo $2$.",
+  "why_open": "Stated as Problem 1 by L. Lin, W. Wang, W. Wang and H. Zhang, A New Sufficient Condition for Oriented Graphs Determined by Their Generalized Skew Spectra, arXiv:2609.03428 (September 2026). Their main theorem (Theorem 3) shows that a controllable oriented graph is determined by its generalized skew spectrum when $d_n$ is square-free, $\\operatorname{rank}_2 W(\\Sigma)=\\lceil n/2\\rceil$, and two further conditions at odd primes hold. Problem 1 asks whether the binary rank condition follows from square-freeness alone, which would make it redundant in the theorem. The authors report that the implication held in every example they examined, without stating a range.",
+  "references": [
+    "https://arxiv.org/abs/2609.03428"
+  ],
+  "fields": [
+    "Graph Theory",
+    "Linear Algebra"
+  ],
+  "authors": [
+    "Limeng Lin",
+    "Wei Wang",
+    "Wei Wang",
+    "Hao Zhang"
+  ],
+  "year": 2026,
+  "proposer": "EHRobinson"
+}
